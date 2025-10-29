@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--bootstrap-link-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!--bootstrap-end-->
+    <!--icon-start-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!--icon-end-->
+
+    <title>Document</title>
+    <style>
+        @import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+        @import url('https://fonts.googleapis.com/css2?family=Barriecito&family=Bungee&family=Lora:ital,wght@0,400..700;1,400..700&family=Lugrasimo&display=swap');
+
+        .section-1 {
+            background-image: url(/files/images/bg-sec-1.jpg);
+            background-size: cover;
+            height: 80vh;
+        }
+
+        .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #e5e7eb;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .card-img-top {
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .btn-secondary-custom {
+            background-color: #000000;
+            /* Secondary (Orange) */
+            border-color: #000000;
+            transition: background-color 0.2s;
+        }
+
+        .btn-secondary-custom:hover {
+            background-color: #111111;
+            border-color: #000000;
+        }
+
+        .text-primary-custom {
+            color: #4f46e5;
+            /* Primary (Indigo) */
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#" style="font-family: Bungee, sans-serif;"><i class="bi bi-apple"></i>Lphone</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/product.html">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">Abouts</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact</a>
+                    </li>
+
+                </ul>
+                <i class="bi bi-person-circle display-5"></i>
+                <!-- <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form> -->
+            </div>
+        </div>
+    </nav>
+
+    <section class="container-fluid section-1 d-flex " style="font-family: Bungee, sans-serif;">
+        <div class="container m-auto align-items-center w-auto">
+            <h1 class="display-1">welcome</h1>
+            <p class="fs-1">It revolutionized mobile computing and communication.</p>
+            <a href="/product.html"><button  class="btn btn-dark rounded-pill px-5"> Explour Naw</button></a>
+        </div>
+    </section>
+    <main class="container my-5">
+        <h1 class="text-center pb-3">New Product</h1>
+        <div id="product-grid" class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 row-cols-xl-4 g-4">
+
+            <!-- Row 1 -->
+            <div class="col">
+                <div class="card shadow-sm h-100">
+                    <img src="/files/images/iphone-13-removebg-preview.png" class="card-img-top "
+                        alt="Luxury Smartwatch X1">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title text-dark fw-semibold text-truncate">iphone 15 pro max</h5>
+                        <p class="card-text h4 fw-bold text-primary-custom mt-2 mb-3">$1</p>
+                        <a href="deitals.html"><button class="btn btn-secondary-custom mt-auto text-white">Add to Cart</button></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card shadow-sm h-100">
+                    <img src="/files/images/iphone-14-removebg-preview.png" class="card-img-top"
+                        alt="Wireless Headphones">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title text-dark fw-semibold text-truncate">iphone 14 pro max</h5>
+                        <p class="card-text h4 fw-bold text-primary-custom mt-2 mb-3">$15</p>
+                       <a href="deitals.html"> <button class="btn btn-secondary-custom mt-auto text-white">Add to Cart</button></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card shadow-sm h-100">
+                    <img src="/files/images/air-removebg-preview.png" class="card-img-top img-fit"
+                        alt="Luxury Smartwatch X1">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title text-dark fw-semibold text-truncate">iphone Air</h5>
+                        <p class="card-text h4 fw-bold text-primary-custom mt-2 mb-3">$9</p>
+                       <a href="deitals.html"> <button class="btn btn-secondary-custom mt-auto text-white">Add to Cart</button></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card shadow-sm h-100">
+                    <img src="/files/images/iphone-17-pro-removebg-preview.png" class="card-img-top"
+                        alt="Wireless Headphones">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title text-dark fw-semibold text-truncate">iphone 17 pro</h5>
+                        <p class="card-text h4 fw-bold text-primary-custom mt-2 mb-3">$100</p>
+                    <a href="deitals.html">    <button class="btn btn-secondary-custom mt-auto text-white">Add to Cart</button></a>
+                    </div>
+                </div>
+            </div>
+
+    </main>
+
+    <section class="container-fluid "
+        style="background-image: url(/files/images/17-pro-baner.jfif); background-repeat: no-repeat ; background-size: cover;  font-family: Bungee, sans-serif; ">
+
+        <div class="row " style="height: 500px; ">
+            <div class="col-5 m-auto ps-5">
+                <h2 class="fs-1 fw-bold">iphone 17 Pro Max</h2>
+                <h2> color </h2>
+                <div class="d-flex gap-3 my-4">
+
+                    <div class=" rounded-circle border-1 border-dark "
+                        style="width: 50px ; height: 50px; background-color: #f97316;"></div>
+                    <div class="bg-dark rounded-circle border-1 border-dark " style="width: 50px ; height: 50px;"></div>
+                    <div class="bg-white rounded-circle border-1 border-dark " style="width: 50px ; height: 50px;">
+                    </div>
+
+                </div>
+
+                <button class="btn btn-secondary-custom mt-auto text-white">Add to Cart</button>
+
+            </div>
+            <div class="col-7">
+
+            </div>
+        </div>
+    </section>
+
+    <section class="container-fluid mt-5" style=" font-family: Bungee, sans-serif;">
+        <h1 class="p-s">iPhone essentials.</h1>
+        <div class="row  d-flex justify-content-center gap-5  ">
+            <div class="col-11 col-xl-5 card  p-4">
+                <h1>iPhone Accessories</h1>
+                <span>Pair your iPhone with a case, wallet or Crossbody Strap in fresh new textures and colours.</span>
+                <img src="/files/images/images-removebg-preview.png" class="img-fluid m-3 h-75  w-100" alt="">
+                <button class="btn btn-secondary-custom mt-auto w-50 text-white m-auto ">More ditalis</button>
+            </div>
+            <div class="col-11 col-xl-5 card  p-4">
+                <h1>iPhone Accessories</h1>
+                <span>Pair your iPhone with a case, wallet or Crossbody Strap in fresh new textures and colours.</span>
+                <img src="/files/images/tag-removebg-preview.png" class="img-fluid m-3 h-75 w-100" alt="">
+                <button class="btn btn-secondary-custom mt-auto w-50 text-white m-auto ">More ditalis</button>
+            </div>
+
+    </section>
+    <section class="container-fluid mt-4" style="font-family: Bungee, sans-serif; ">
+        <h1 class="ps-5">Other gadgets</h1>
+        <div class="col-xl-12 ">
+
+            <div class="row gap-5  m-3  d-flex justify-content-center">
+
+                <div class="col-12 col-xl-3 card text-white   p-4 "
+                    style=" height:500px;    background-image: url(/files/images/klim-musalimov-wnA994TTts4-unsplash.jpg); background-size: cover;  transition:none;">
+                    <h3 class="fs-5">Innovation</h3>
+                    <h1 class="fs-5">Beautiful and durable, <br> by design.</h1>
+
+                </div>
+                <div class="col-12 col-xl-3 card text-white   p-4 "
+                    style=" height:500px;    background-image: url(/files/images/airpods.jpg); background-size: cover;  transition:none;">
+                    <h3 class="fs-5">Innovation</h3>
+                    <h1 class="fs-5">Beautiful and durable, <br> by design.</h1>
+
+                </div>
+                <div class="col-12 col-xl-3 card text-white   p-4 "
+                    style=" height:500px;    background-image: url(/files/images/elliot-aidam-WNQcYzBGyvA-unsplash.jpg); background-size: cover;  transition:none;">
+                    <h3 class="fs-5">Innovation</h3>
+                    <h1 class="fs-5">Beautiful and durable, <br> by design.</h1>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+<footer class="bg-dark text-white pt-5 pb-4 mt-auto">
+    <div class="container">
+        <div class="row text-center text-md-start">
+            
+            <!-- Column 1: Logo and Introduction -->
+            <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+                <a class="footer-logo d-block mb-3" href="#">
+                    <i class="fas fa-moon me-2"></i>DarkCorp
+                </a>
+                <p class="text-secondary">
+                    Building the future on a strong foundation of digital innovation and superior user experience.
+                </p>
+                <div class="d-flex justify-content-center justify-content-md-start">
+                    <a href="#" class="text-white social-icon me-3"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="text-white social-icon me-3"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-white social-icon me-3"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="text-white social-icon"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <hr class="w-100 clearfix d-md-none" />
+
+            <!-- Column 2: Products Links -->
+            <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+                <h5 class="text-uppercase mb-4 font-weight-bold text-primary">Products</h5>
+                <p>
+                    <a href="#" class="text-white link-light text-decoration-none">Analytics Platform</a>
+                </p>
+                <p>
+                    <a href="#" class="text-white link-light text-decoration-none">Cloud Hosting</a>
+                </p>
+                <p>
+                    <a href="#" class="text-white link-light text-decoration-none">AI Solutions</a>
+                </p>
+                <p>
+                    <a href="#" class="text-white link-light text-decoration-none">Enterprise Tools</a>
+                </p>
+            </div>
+
+            <hr class="w-100 clearfix d-md-none" />
+
+            <!-- Column 3: Company Links -->
+            <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
+                <h5 class="text-uppercase mb-4 font-weight-bold text-primary">Company</h5>
+                <p>
+                    <a href="#" class="text-white link-light text-decoration-none">About Us</a>
+                </p>
+                <p>
+                    <a href="#" class="text-white link-light text-decoration-none"></a>
+                </p>
+                <p>
+                    <a href="#" class="text-white link-light text-decoration-none">Products</a>
+                </p>
+                <p>
+                    <a href="#" class="text-white link-light text-decoration-none">Contact</a>
+                </p>
+            </div>
+
+            <hr class="w-100 clearfix d-md-none" />
+
+            <!-- Column 4: Contact -->
+            <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+                <h5 class="text-uppercase mb-4 font-weight-bold text-primary">Contact</h5>
+                <p><i class="fas fa-home me-3"></i> 123 Dark St, Night City, 90210</p>
+                <p><i class="fas fa-envelope me-3"></i> info@darkcorp.com</p>
+                <p><i class="fas fa-phone me-3"></i> + 01 234 567 89</p>
+                <p><i class="fas fa-print me-3"></i> + 01 234 567 88</p>
+            </div>
+            
+        </div>
+        
+        <hr class="my-3 text-secondary">
+
+        <!-- Copyright Section -->
+        <div class="row d-flex align-items-center">
+            <div class="col-md-7 col-lg-8">
+                <p class="text-center text-md-start mb-0 text-secondary">
+                    <i class="bi bi-c-circle"></i> 2024 DarkCorp. All rights reserved.
+                </p>
+            </div>
+            <div class="col-md-5 col-lg-4 text-center text-md-end">
+                <a href="#" class="text-white link-light me-3 text-decoration-none">Privacy Policy</a>
+                <a href="#" class="text-white link-light text-decoration-none">Terms of Service</a>
+            </div>
+        </div>
+    </div>
+</footer>
+</body>
+
+</html>
